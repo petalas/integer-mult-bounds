@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "base_commit": "80ed882d2a2352529f5be06672459cedf856c1eb",
+  "files": [
+    {
+      "path": "certificates/selected-result.json",
+      "usage": "provenance",
+      "git_blob": "75d77b328ea02ded535e7f23aee5b1e55d0bb1a8",
+      "sha256": "154c3d30455d778fd3343b6b4851f0fa4665f0f7625b0adb3675e2bafbbf6bf1"
+    },
+    {
+      "path": "docs/research/agent-task-catalog.json",
+      "usage": "provenance",
+      "git_blob": "3404fbdd5e7529a0674eef26114b5071e4586cec",
+      "sha256": "ead6cdc9d0af6d58e8a49744d8ec8c7c15e13d2ba93c276c434bcf9b51b93a81"
+    },
+    {
+      "path": "research/numerical-tape-overhead/README.md",
+      "usage": "input",
+      "git_blob": "d502bf6267d1df107b699930c41b8d67107784f5",
+      "sha256": "5d4f65a5a3e65e9d7335f073617f1f045f78cd4c9b017f2320647994ed289ae7"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/foundations/nonstationary-rational-walsh.md",
+      "usage": "input",
+      "git_blob": "2dfab4328876e6bb52fdae9b4f53731754c00765",
+      "sha256": "748d4ad57f28d8b4f3a8015b7417e7e9b6db5499f5400cb354193307b8cc9699"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/walsh-child-clock.md",
+      "usage": "input",
+      "git_blob": "8e35b311390ab65d5f0177e56f818d41accb9ab5",
+      "sha256": "a4240c6869b895ba0334ca01e6fe4a984b2cb1dcf31ef956ac942afaee16a9c1"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/walsh-node.md",
+      "usage": "input",
+      "git_blob": "33d2e26d479a82f071d815268875de21e5b50b73",
+      "sha256": "f3c3bb2f8520f0bc5796bf66c3e743826716af8755d7b20768058a30471129f2"
+    },
+    {
+      "path": "research/numerical-tape-overhead/CONSTRUCTION.md",
+      "usage": "input",
+      "git_blob": "6fb89a102ae6536f9b2435588f480c05b3ebeb4d",
+      "sha256": "85e486e258bd7226cbc8b08acc894559afc1123c6acd2ba00f18ccd8993cdb6c"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/address-axis-window.md",
+      "usage": "input",
+      "git_blob": "4d424533c20eedbaba3959a66636257b1fbc673b",
+      "sha256": "68f56e62696070b4cc5cf7768ffefa1c379bbb1379fbae9ccacc90cab55c9877"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/outer-layers.md",
+      "usage": "input",
+      "git_blob": "d8c2abc98cea1e91de9ac1935d842dafeeb101ff",
+      "sha256": "6e2857df994cc444763500689913e47dc6c6af401bbec09069ba2e53393ebf00"
+    }
+  ]
+}

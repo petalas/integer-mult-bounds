@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/numerical-tape-overhead/CONSTRUCTION.md",
+    "research/numerical-tape-overhead/README.md",
+    "research/numerical-tape-overhead/proof/address-axis-window.md",
+    "research/numerical-tape-overhead/proof/foundations/nonstationary-rational-walsh.md",
+    "research/numerical-tape-overhead/proof/outer-layers.md",
+    "research/numerical-tape-overhead/proof/walsh-child-clock.md",
+    "research/numerical-tape-overhead/proof/walsh-node.md"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-I",
+        "-W",
+        "error",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 60,
+      "checks": "Minimum integer child count, width rounding, literal stationary leaves, layer support, Walsh swap conjugation, and rejection controls."
+    },
+    {
+      "argv": [
+        "{python}",
+        "-I",
+        "-W",
+        "error",
+        "-O",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 60,
+      "checks": "Minimum integer child count, width rounding, literal stationary leaves, layer support, Walsh swap conjugation, and rejection controls."
+    }
+  ]
+}
