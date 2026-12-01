@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "base_commit": "80ed882d2a2352529f5be06672459cedf856c1eb",
+  "files": [
+    {
+      "path": "certificates/selected-result.json",
+      "usage": "provenance",
+      "git_blob": "75d77b328ea02ded535e7f23aee5b1e55d0bb1a8",
+      "sha256": "154c3d30455d778fd3343b6b4851f0fa4665f0f7625b0adb3675e2bafbbf6bf1"
+    },
+    {
+      "path": "docs/research/agent-task-catalog.json",
+      "usage": "provenance",
+      "git_blob": "3404fbdd5e7529a0674eef26114b5071e4586cec",
+      "sha256": "ead6cdc9d0af6d58e8a49744d8ec8c7c15e13d2ba93c276c434bcf9b51b93a81"
+    },
+    {
+      "path": "research/numerical-tape-overhead/REVIEW.md",
+      "usage": "provenance",
+      "git_blob": "e044d86c7ef97e142d588d151b6e736a7fdd9e52",
+      "sha256": "762b5ee7736f23472a1876f4efa6dae1df0632a2d6d95a8acad16394e6362a22"
+    },
+    {
+      "path": "research/numerical-tape-overhead/S008/BankReturn.lean",
+      "usage": "provenance",
+      "git_blob": "da93755f89b98425a817a749ccd2f4e15e4de3ad",
+      "sha256": "959b86eed53b153bd803f4a415ec800745affb5cae78e17bdd9b9c93ae2f9eaa"
+    },
+    {
+      "path": "research/numerical-tape-overhead/S008/CallLedger.lean",
+      "usage": "provenance",
+      "git_blob": "dc6cb74af571c64df97a212bc7243f13a18d0e7b",
+      "sha256": "06581cd277f646af2296bad81262a9d5d2b79627af6bb1b28373cd18320227f4"
+    },
+    {
+      "path": "research/numerical-tape-overhead/S008/OccupiedBank.lean",
+      "usage": "provenance",
+      "git_blob": "48f683e05ddf760715fff810078d34c423268bbd",
+      "sha256": "040d5ebc223df1707ca7fe0a0fabf61c4e73a382a79b4c8a3846d3b6d09a9067"
+    },
+    {
+      "path": "research/numerical-tape-overhead/S008/RoleMask.lean",
+      "usage": "provenance",
+      "git_blob": "f3f2ce03c17f10b123f62a98dd8c269a0b68366a",
+      "sha256": "ace663dfa4ed2d9432740e0fe7ee5b637c24dd28c672d3ce6fe382fb339eba16"
+    },
+    {
+      "path": "research/numerical-tape-overhead/checks/node-tapes.py",
+      "usage": "input",
+      "git_blob": "eb12cc851685a594815e93bb4482ca1ccec8bd65",
+      "sha256": "3ba6e2d10ae0215c3276bb3ca6412210b0b0970206c530bdb28816c01c924fb2"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/node-streams.md",
+      "usage": "provenance",
+      "git_blob": "af62b651c2c0c15bfe636856a26df7e938d3a0fd",
+      "sha256": "06b60cbe855a5245a2e0e54fd0b56880c7f0cd7a08ea8bef7b432d04f2341dad"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/recount-handoff.md",
+      "usage": "provenance",
+      "git_blob": "316bea752b6307a2f309dc629aefbfbe76b8e3a9",
+      "sha256": "8e9fd2b0686b81d157e87a51563a4e69dbfe601391eab3c4c860bbc5204d024b"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/routing-outer-space.md",
+      "usage": "provenance",
+      "git_blob": "e617a4533d554c522d52a86fef326cade110e7d6",
+      "sha256": "da96cc486a83537c0654763793a16537ad6052a9b534c23cbb931e48a5587b62"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/walsh-joins.md",
+      "usage": "provenance",
+      "git_blob": "c2bd37b54b102db38c76f73c4ad91ecaf3f6f466",
+      "sha256": "502d61e31169cbb8a61da193774644f69fc1a062ddd8fac3421767d55f0bd3ae"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/walsh-node.md",
+      "usage": "provenance",
+      "git_blob": "33d2e26d479a82f071d815268875de21e5b50b73",
+      "sha256": "f3c3bb2f8520f0bc5796bf66c3e743826716af8755d7b20768058a30471129f2"
+    }
+  ]
+}
