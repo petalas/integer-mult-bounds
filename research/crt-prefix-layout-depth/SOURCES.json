@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "base_commit": "80ed882d2a2352529f5be06672459cedf856c1eb",
+  "files": [
+    {
+      "path": "certificates/selected-result.json",
+      "usage": "provenance",
+      "git_blob": "75d77b328ea02ded535e7f23aee5b1e55d0bb1a8",
+      "sha256": "154c3d30455d778fd3343b6b4851f0fa4665f0f7625b0adb3675e2bafbbf6bf1"
+    },
+    {
+      "path": "docs/research/agent-task-catalog.json",
+      "usage": "provenance",
+      "git_blob": "3404fbdd5e7529a0674eef26114b5071e4586cec",
+      "sha256": "ead6cdc9d0af6d58e8a49744d8ec8c7c15e13d2ba93c276c434bcf9b51b93a81"
+    },
+    {
+      "path": "docs/research/pr-intake-checkpoint.json",
+      "usage": "provenance",
+      "git_blob": "a298560e819518806852f6d16a49513e487f505c",
+      "sha256": "1a47a06503553ec83b519fbfd7e89b059462e336ddc1612bc34cf9d478f6447a"
+    },
+    {
+      "path": "research/numerical-tape-overhead/checks/word-toom.py",
+      "usage": "input",
+      "git_blob": "03695ad5e114032e1e067daf9186a0fb4143fa2e",
+      "sha256": "4f7616919300fc05d6252fb17a7b5482fe605ecf1bf95a039c20efd90c7436a1"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/outer-layers.md",
+      "usage": "input",
+      "git_blob": "d8c2abc98cea1e91de9ac1935d842dafeeb101ff",
+      "sha256": "6e2857df994cc444763500689913e47dc6c6af401bbec09069ba2e53393ebf00"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/routing-outer-permutations.md",
+      "usage": "input",
+      "git_blob": "99d5f46a1b12c95d840221979d126d755647030a",
+      "sha256": "7bd13d6e777c21318288bbcf1888b9e8c1483b4d3b271f60084ec631a00ec8f6"
+    },
+    {
+      "path": "research/numerical-tape-overhead/proof/word-toom.md",
+      "usage": "input",
+      "git_blob": "782c9b910575ac0ddde602e1d199bef410bca16b",
+      "sha256": "1f7f7c24f0464d9d566e04535e7cd56c9172639af52b697633bdf5dd13f30847"
+    }
+  ]
+}
